@@ -1,0 +1,1 @@
+prediction_id,image_id,food_id,marker_detected,segmentation_method,area_cm2,length_cm,width_cm,estimated_height_cm,estimated_volume_ml,density_g_ml,predicted_weight_g,actual_weight_g,absolute_error_g,percentage_error,uncertainty_lower_g,uncertainty_upper_g,status,refusal_reason

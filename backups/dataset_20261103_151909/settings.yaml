@@ -1,0 +1,5 @@
+aruco_dictionary: DICT_4X4_50
+aruco_id: 0
+nominal_marker_size_mm: 50
+monte_carlo_samples: 5000
+random_seed: 42

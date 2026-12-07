@@ -1,0 +1,5 @@
+food_id,food_name,folder_name,difficulty_group,shape_model,density_g_ml,density_sd_g_ml,,height_sd_cm,calibrated,
+F01,Toast slice,toast,G1 regular,slab,0.251,0.023,1.22,0.2168,TRUE,
+F02,Cheese slice,cheese,G1 regular,slab,1.04,0.04,0.3,0.01,TRUE,almarai light slice
+F03,Boiled egg,egg,G1 regular,ellipsoid,1.02,0.02,3.5,0.21,TRUE,al ain medium eggs
+F04,Stacked cheese,stacked_cheese,G3 stacked,slab,1.04,0.04,not defined,not defined,TRUE,almarai light slice

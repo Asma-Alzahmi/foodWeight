@@ -1,0 +1,21 @@
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+*.pyc
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Build and generated output
+build/
+dist/
+out/
+*.egg-info/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/

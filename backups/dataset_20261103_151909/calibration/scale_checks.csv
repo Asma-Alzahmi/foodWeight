@@ -1,0 +1,4 @@
+session_id,reference_weight_g,reading_1_g,reading_2_g,reading_3_g,passed,notes
+S01,100,100,99.8,100,TRUE,
+S02,100,99.9,100,100,TRUE,
+S03,100,100.1,100,100,TRUE,
