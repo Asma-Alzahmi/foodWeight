@@ -10,7 +10,6 @@ An explainable computer-vision pipeline that estimates food weight from a single
 - Streamlit
 - pytest
 
-![Demo](./demo.png)
 
 ## Install and run
 
